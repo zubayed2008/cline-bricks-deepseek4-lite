@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Breakout - Brick Breaker Game</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      color: white;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      letter-spacing: 3px;
+      color: #61dafb;
+      text-shadow: 0 0 20px rgba(97, 218, 251, 0.5);
+      margin: 15px 0;
+    }
+
+    .game-container {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    canvas {
+      background: #111;
+      border: 2px solid #61dafb;
+      border-radius: 8px;
+      box-shadow: 0 0 30px rgba(97, 218, 251, 0.3);
+      cursor: none;
+    }
+
+    .score-panel {
+      display: flex;
+      justify-content: space-between;
+      width: 600px;
+      margin-top: 15px;
+      font-size: 1.2rem;
+      color: #aaa;
+    }
+
+    #score, #lives {
+      color: #61dafb;
+      font-weight: bold;
+    }
+
+    .controls {
+      margin-top: 10px;
+      color: #888;
+      font-size: 0.9rem;
+      text-align: center;
+    }
+  </style>
+</head>
+<body>
+  <div class="game-container">
+    <h1>🧱 BREAKOUT</h1>
+    <canvas id="gameCanvas" width="600" height="450"></canvas>
+    <div class="score-panel">
+      <span>Score : <span id="score">0</span></span>
+      <span>Lives : <span id="lives">3</span></span>
+    </div>
+    <div class="controls">
+      Move: <strong>Mouse</strong> or <strong>Arrow Keys</strong> | Start: <strong>Enter</strong>
+    </div>
+  </div>
+
+  <script src="play.js"></script>
+</body>
+</html>

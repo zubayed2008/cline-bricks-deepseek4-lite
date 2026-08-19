@@ -1,0 +1,33 @@
+# Breakout Game
+
+A classic Breakout/Arkanoid game built with HTML5 Canvas and vanilla JavaScript. No external libraries or build tools needed.
+
+## How to Run
+
+Simply open the `index.html` file in your web browser. No server or build setup required.
+
+## How to Play
+
+- **Mouse** or **Arrow Keys** to move the paddle
+- Break all bricks to win
+- Don't let the ball fall below the paddle
+- You have 3 lives
+
+## Game Features
+
+- Mouse and keyboard controls (Left/Right arrows)
+- 36 breakable bricks (4 colors, each worth different points)
+- Difficulty progression (ball speeds up with each paddle hit)
+- Score tracking
+- Lives system (3 lives)
+- Win/Loss states with restart option
+
+## Controls
+
+- **Mouse**: Move the paddle with your mouse
+- **Left/Right Arrow keys**: Move the paddle
+- **Enter**: Start or restart the game
+
+## How to Run
+
+Simply open `index.html` in your web browser. No server or dependencies required.
